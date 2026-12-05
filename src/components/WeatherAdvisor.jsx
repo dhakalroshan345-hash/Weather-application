@@ -11,7 +11,7 @@ function WeatherAdvisor({ weather }) {
         <span><Lightbulb size={18} aria-hidden="true" /></span>
         <div>
           <p>Smart Weather Advisor</p>
-          <h2>Today’s useful guidance</h2>
+          <h2>Today's useful guidance</h2>
         </div>
       </div>
       <div className="advice-list">
